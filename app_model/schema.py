@@ -15,3 +15,16 @@ def create_user_table(conn):
         )
     """)
     conn.commit()
+
+
+def create_reset_table(conn):
+    """Create the table that holds password reset codes."""
+    cur = conn.cursor()
+    cur.execute("""
+        CREATE TABLE IF NOT EXISTS password_resets (
+            username   TEXT PRIMARY KEY COLLATE NOCASE,
+            code_hash  TEXT NOT NULL,
+            expires_at REAL NOT NULL
+        )
+    """)
+    conn.commit()

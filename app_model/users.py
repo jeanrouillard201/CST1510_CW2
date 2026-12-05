@@ -5,7 +5,9 @@ generate_hash and is_valid_hash are the Week 9 functions, unchanged.
 register_user and login_user keep the same shape: they return (True or False, message).
 """
 
+import secrets
 import sqlite3
+import time
 
 import bcrypt
 
@@ -101,3 +103,35 @@ def migrate_users_file(conn, path):
                 add_user(conn, name, password_hash)
                 added += 1
     return added
+
+
+# ---- password reset ---------------------------------------------------------
+
+def request_reset(conn, username):
+    """Make an 8-digit code valid for 10 minutes. Returns the code, or None if the user does not exist."""
+    if get_user(conn, username.strip()) is None:
+        return None
+    code = "".join(secrets.choice("0123456789") for _ in range(8))
+    cur = conn.cursor()
+    cur.execute(
+        "INSERT OR REPLACE INTO password_resets (username, code_hash, expires_at) VALUES (?, ?, ?)",
+        (username.strip(), generate_hash(code), time.time() + 600),
+    )
+    conn.commit()
+    return code
+
+
+def reset_password(conn, username, code, new_password):
+    """Check the code, then set the new password. Returns (True or False, a message)."""
+    if len(new_password) < 8:
+        return False, "Password must be at least 8 characters."
+    cur = conn.cursor()
+    cur.execute("SELECT code_hash, expires_at FROM password_resets WHERE username = ?", (username.strip(),))
+    row = cur.fetchone()
+    if row is None or time.time() > row[1] or not is_valid_hash(code.strip(), row[0]):
+        return False, "Invalid or expired code."
+    cur.execute("UPDATE users SET password_hash = ? WHERE username = ?",
+                (generate_hash(new_password), username.strip()))
+    cur.execute("DELETE FROM password_resets WHERE username = ?", (username.strip(),))
+    conn.commit()
+    return True, "Password changed. You can log in now."
