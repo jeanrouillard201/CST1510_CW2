@@ -108,14 +108,14 @@ def migrate_users_file(conn, path):
 # ---- password reset ---------------------------------------------------------
 
 def request_reset(conn, username):
-    """Make an 8-digit code valid for 10 minutes. Returns the code, or None if the user does not exist."""
+    """Make an 8-digit code valid for 5 minutes. Returns the code, or None if the user does not exist."""
     if get_user(conn, username.strip()) is None:
         return None
     code = "".join(secrets.choice("0123456789") for _ in range(8))
     cur = conn.cursor()
     cur.execute(
         "INSERT OR REPLACE INTO password_resets (username, code_hash, expires_at) VALUES (?, ?, ?)",
-        (username.strip(), generate_hash(code), time.time() + 600),
+        (username.strip(), generate_hash(code), time.time() + 300),
     )
     conn.commit()
     return code
