@@ -1,8 +1,3 @@
-"""
-fetch_data.py - Week 8: get data from an API and save it as DATA/raw.csv.
-
-Run it:  python fetch_data.py
-"""
 
 from pathlib import Path
 
@@ -11,20 +6,18 @@ import requests
 
 # ---- Settings: the only part you change for your own data ------------------
 
-URL = "https://earthquake.usgs.gov/fdsnws/event/1/query"
-PARAMS = {"format": "geojson", "minmagnitude": 2.5, "limit": 500, "orderby": "time"}
-RECORDS_KEY = "features"          # the key that holds the list of records (None if the reply is already a list)
+URL = "https://disease.sh/v3/covid-19/countries"
+PARAMS = {}
+RECORDS_KEY = None                # the reply is already a list of countries
 
 RENAME = {                        # ugly column name -> short column name
-    "properties_mag": "mag",
-    "properties_place": "place",
-    "properties_time": "time",
-    "properties_magType": "mag_type",
-    "properties_sig": "significance",
-    "properties_tsunami": "tsunami",
+    "countryInfo_iso3": "iso3",
+    "countryInfo_lat": "lat",
+    "countryInfo_long": "long",
 }
-KEEP = ["time", "place", "mag", "mag_type", "depth_km", "significance", "tsunami"]   # the columns you want
-MUST_HAVE = ["mag"]               # drop any row that is empty in these columns
+KEEP = ["country", "continent", "iso3", "population", "cases", "todayCases",
+        "deaths", "todayDeaths", "recovered", "active", "critical", "tests"]
+MUST_HAVE = ["country", "cases"]  # drop any row that is empty in these columns
 
 RAW_FILE = Path(__file__).parent / "DATA" / "raw.csv"
 
@@ -35,7 +28,7 @@ def get_data(url, params):
     """Ask the API for data. Returns the JSON reply, or None if something went wrong."""
     try:
         response = requests.get(url, params=params, timeout=15)
-        response.raise_for_status()          # turns 404, 500 ... into an error
+        response.raise_for_status()
         return response.json()
     except requests.RequestException as error:
         print("Could not get the data:", error)
@@ -45,17 +38,13 @@ def get_data(url, params):
 def make_table(data, records_key):
     """Turn the JSON reply into a pandas table."""
     records = data[records_key] if records_key else data
-    return pd.json_normalize(records, sep="_")      # nested {"a": {"b": 1}} becomes column a_b
+    return pd.json_normalize(records, sep="_")
 
 
 def tidy_data(df):
     """Rename, keep and clean the columns."""
     df = df.rename(columns=RENAME)
-
-    # Earthquakes only: the coordinates arrive as a list [longitude, latitude, depth]
-    df["depth_km"] = df["geometry_coordinates"].apply(lambda coords: coords[2])
-    df["time"] = pd.to_datetime(df["time"], unit="ms").dt.strftime("%Y-%m-%d %H:%M:%S")
-
+    df["continent"] = df["continent"].replace("", "Unknown").fillna("Unknown")
     df = df[KEEP]
     df = df.dropna(subset=MUST_HAVE)
     return df

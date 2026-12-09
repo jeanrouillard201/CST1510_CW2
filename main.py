@@ -11,7 +11,7 @@ from app_model.records import get_all_records
 from app_model.schema import create_reset_table, create_user_table
 from app_model.users import login_user, register_user, request_reset, reset_password
 
-st.set_page_config(page_title="Earthquakes dashboard", page_icon="")
+st.set_page_config(page_title="COVID-19 dashboard", page_icon="🦠")
 
 if "logged_in" not in st.session_state:
     st.session_state.logged_in = False
@@ -71,7 +71,7 @@ def login_page():
 
 
 def dashboard_page():
-    st.title("🌍 Dashboard earthquake")
+    st.title("🦠 Dashboard COVID-19")
     st.sidebar.write(f"Logged in as: **{st.session_state.username}**")
     if st.sidebar.button("Log out"):
         st.session_state.logged_in = False
@@ -83,15 +83,18 @@ def dashboard_page():
     conn.close()
 
     col1, col2, col3 = st.columns(3)
-    col1.metric("Earthquake", len(df))
-    col2.metric("Magnitude average", round(df["mag"].mean(), 2))
-    col3.metric("Magnitude maximum", df["mag"].max())
+    col1.metric("Countries", len(df))
+    col2.metric("Total cases", f"{int(df['cases'].sum()):,}")
+    col3.metric("Total deaths", f"{int(df['deaths'].sum()):,}")
 
-    st.subheader("Number of earthquake by magnitude type")
-    st.bar_chart(df.groupby("mag_type").size())
+    st.subheader("Cases by continent")
+    st.bar_chart(df.groupby("continent")["cases"].sum())
 
-    st.subheader("Average magnitude by type")
-    st.bar_chart(df.groupby("mag_type")["mag"].mean())
+    st.subheader("Deaths by continent")
+    st.bar_chart(df.groupby("continent")["deaths"].sum())
+
+    st.subheader("Top 10 countries by cases")
+    st.bar_chart(df.nlargest(10, "cases").set_index("country")["cases"])
 
     st.subheader("Data")
     st.dataframe(df)

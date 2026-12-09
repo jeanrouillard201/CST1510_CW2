@@ -1,501 +1,232 @@
-time,place,mag,mag_type,depth_km,significance,tsunami
-2026-12-02 09:07:18,"5 km NW of Little America, Wyoming",3.19,ml,-3.38000011444092,157,0
-2026-12-02 08:37:27,"30 km NW of San Antonio, Puerto Rico",3.01,md,7.09,139,0
-2026-12-02 07:15:54,"30 km NW of San Antonio, Puerto Rico",2.83,md,11.16,123,0
-2026-12-02 07:01:52,"51 km NW of Isangel, Vanuatu",4.6,mb,157.128,326,0
-2026-12-02 06:43:58,"264 km WSW of Adak, Alaska",4.5,mb,10.0,312,0
-2026-12-02 06:28:36,"264 km WSW of Adak, Alaska",5.1,mb,10.0,400,0
-2026-12-02 06:02:43,"71 km N of Isangel, Vanuatu",5.3,mww,243.217,432,0
-2026-12-02 05:09:15,"9 km NW of Point MacKenzie, Alaska",4.8,ml,38.1,834,1
-2026-12-02 04:10:47,"156 km S of Severo-Kuril’sk, Russia",4.8,mb,40.353,354,0
-2026-12-02 04:06:51,"Rat Islands, Aleutian Islands, Alaska",3.4,ml,7.0,178,0
-2026-12-02 03:18:47,"40 km WNW of Kirakira, Solomon Islands",4.6,mb,71.25,326,0
-2026-12-02 02:58:31,"150 km E of Kuril’sk, Russia",4.6,mb,79.83,326,0
-2026-12-02 02:57:25,"33 km WSW of Nanwalek, Alaska",5.2,ml,69.7,848,1
-2026-12-02 02:54:45,"Rat Islands, Aleutian Islands, Alaska",3.5,ml,12.5,188,0
-2026-12-02 02:47:47,"Rat Islands, Aleutian Islands, Alaska",3.3,ml,7.2,168,0
-2026-12-02 02:17:10,"103 km SSE of Sand Point, Alaska",3.5,ml,20.0,188,0
-2026-12-02 02:15:29,"285 km ESE of Attu Station, Alaska",4.5,mb,35.0,312,0
-2026-12-02 02:15:02,"Rat Islands, Aleutian Islands, Alaska",3.4,ml,7.5,178,0
-2026-12-02 02:13:24,"267 km ESE of Attu Station, Alaska",4.2,ml,5.0,271,0
-2026-12-02 01:52:02,"28 km WNW of Petersville, Alaska",2.5,ml,91.2,96,0
-2026-12-02 01:06:23,"22 km S of Hihifo, Tonga",4.7,mb,108.158,340,0
-2026-12-02 00:26:00,"292 km ESE of Attu Station, Alaska",3.8,ml,10.0,222,0
-2026-12-02 00:24:39,"20 km WNW of Tyrma, Russia",4.7,mb,11.538,340,0
-2026-12-02 00:20:18,"12 km WSW of Avenal, CA",2.52,md,11.8400001525879,98,0
-2026-12-01 23:59:37,"26 km NW of Ocotillo, CA",2.72,ml,11.02,114,0
-2026-12-01 23:19:28,"269 km ESE of Attu Station, Alaska",4.2,mb,10.0,271,0
-2026-12-01 22:56:49,"250 km NE of Lospalos, Timor Leste",4.2,mb,280.37,271,0
-2026-12-01 22:52:56,"26 km NW of Ocotillo, CA",3.64,ml,11.53,208,0
-2026-12-01 22:50:03,"282 km ESE of Attu Station, Alaska",3.9,ml,10.0,234,0
-2026-12-01 22:25:16,"284 km ESE of Attu Station, Alaska",3.7,ml,10.0,211,0
-2026-12-01 18:45:48,"54 km S of Adak, Alaska",4.1,mb,38.456,259,0
-2026-12-01 17:58:43,"9 km ENE of Guaymate, Dominican Republic",4.22,md,124.0,274,0
-2026-12-01 17:15:14,"67 km NE of Cruz Bay, U.S. Virgin Islands",2.81,md,36.17,121,0
-2026-12-01 16:46:30,"12 km ESE of Chenega, Alaska",2.6,ml,20.1,104,0
-2026-12-01 16:38:30,"18 km S of Nixon, Texas",3.2,ml,7.0143,158,0
-2026-12-01 15:59:41,"Rat Islands, Aleutian Islands, Alaska",4.8,mb,9.219,354,0
-2026-12-01 15:54:21,"281 km ESE of Attu Station, Alaska",3.7,ml,6.8,211,0
-2026-12-01 15:27:37,"22 km WSW of Denali Park, Alaska",3.2,ml,113.1,158,0
-2026-12-01 15:27:16,"13 km ESE of Bagadó, Colombia",4.6,mb,111.631,326,0
-2026-12-01 12:52:48,"73 km S of Shikotan, Russia",4.5,mb,46.902,312,0
-2026-12-01 12:40:09,"285 km ESE of Attu Station, Alaska",4.3,ml,14.2,284,0
-2026-12-01 12:11:40,"12 km SW of Jal, New Mexico",2.8,ml,7.3175,121,0
-2026-12-01 12:11:37,"179 km WSW of Gorontalo, Indonesia",4.8,mb,186.324,354,0
-2026-12-01 11:48:50,"275 km ESE of Attu Station, Alaska",4.3,ml,6.9,284,0
-2026-12-01 11:04:32,"14 km SE of Susitna North, Alaska",2.6,ml,37.9,104,0
-2026-12-01 10:50:38,"18 km SE of Silver Springs, Nevada",3.48,mwr,4.0,186,0
-2026-12-01 10:50:16,"19 km SE of Silver Springs, Nevada",3.04,ml,6.1218,142,0
-2026-12-01 10:32:11,"31 km NE of Codrington, Antigua and Barbuda",4.4,mb,28.524,298,0
-2026-12-01 09:56:27,"45 km ESE of Īlām, Iran",4.9,mb,10.0,370,0
-2026-12-01 09:42:30,"238 km SE of Chiniak, Alaska",3.6,ml,10.0,199,0
-2026-12-01 09:26:47,south of the Fiji Islands,5.0,mb,576.381,385,0
-2026-12-01 09:07:15,"285 km WNW of Bandon, Oregon",3.9,mb,10.0,234,0
-2026-12-01 08:30:14,"2 km ENE of The Geysers, CA",2.7,md,1.25999999046326,113,0
-2026-12-01 08:23:07,"17 km SSE of Ackerly, Texas",2.8,ml,6.1768,121,0
-2026-12-01 08:03:53,"27 km NW of Albardón, Argentina",4.5,mb,101.714,312,0
-2026-12-01 07:20:46,"21 km NNW of Maliana, Timor Leste",4.8,mb,10.0,355,0
-2026-12-01 07:04:52,"17 km SSE of Ackerly, Texas",3.2,ml,5.7861,159,0
-2026-12-01 07:02:55,"17 km SSE of Ackerly, Texas",3.3,ml,6.0303,168,0
-2026-12-01 05:32:18,"268 km ESE of Attu Station, Alaska",4.2,ml,8.4,271,0
-2026-12-01 05:25:20,"9 km ENE of Skwentna, Alaska",2.9,ml,79.6,129,0
-2026-12-01 05:06:49,"76 km N of Tierras Nuevas Poniente, Puerto Rico",3.11,md,24.81,149,0
-2026-12-01 03:34:15,"30 km ESE of Serdar, Turkmenistan",4.3,mb,10.0,284,0
-2026-12-01 03:02:45,"Rat Islands, Aleutian Islands, Alaska",3.9,mb,9.939,234,0
-2026-12-01 03:01:26,"299 km ESE of Attu Station, Alaska",3.8,mb,10.176,222,0
-2026-12-01 02:55:39,"45 km W of Anchor Point, Alaska",2.6,ml,86.4,104,0
-2026-12-01 02:42:02,"44 km W of Ollagüe, Chile",4.2,mb,125.537,271,0
-2026-12-01 02:38:58,Kermadec Islands region,4.3,mb,245.745,284,0
-2026-12-01 02:30:33,"91 km NW of Elfin Cove, Alaska",2.9,ml,10.0,129,0
-2026-12-01 01:31:58,"58 km NE of Camiña, Chile",4.6,mb,128.8,326,0
-2026-12-01 01:12:39,"297 km ESE of Attu Station, Alaska",3.8,mb,5.861,222,0
-2026-11-30 23:55:40,"275 km ESE of Attu Station, Alaska",4.2,mb,35.0,271,0
-2026-11-30 23:53:41,"297 km ESE of Attu Station, Alaska",3.6,ml,12.7,199,0
-2026-11-30 23:52:39,"292 km ESE of Attu Station, Alaska",3.5,ml,12.8,188,0
-2026-11-30 23:49:39,"259 km ESE of Attu Station, Alaska",4.1,ml,5.9,259,0
-2026-11-30 23:39:56,"268 km ESE of Attu Station, Alaska",4.4,mb,33.741,298,0
-2026-11-30 23:29:37,"121 km ESE of Pangai, Tonga",4.9,mb,10.0,369,0
-2026-11-30 22:32:44,"23 km ESE of Eagle Village, Alaska",2.6,ml,10.009,104,0
-2026-11-30 22:09:07,"278 km ESE of Attu Station, Alaska",3.6,ml,4.7,199,0
-2026-11-30 21:58:07,"285 km ESE of Attu Station, Alaska",3.4,ml,6.7,178,0
-2026-11-30 21:52:40,"13 km WSW of San Rafael del Yuma, Dominican Republic",3.77,md,142.0,219,0
-2026-11-30 21:52:37,South Sandwich Islands region,5.0,mb,122.991,385,0
-2026-11-30 21:46:29,"298 km ESE of Attu Station, Alaska",3.5,ml,10.601,188,0
-2026-11-30 21:28:00,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,8.0,199,0
-2026-11-30 20:54:33,"295 km ESE of Attu Station, Alaska",3.3,ml,7.6,168,0
-2026-11-30 20:45:51,"273 km SE of Attu Station, Alaska",3.8,ml,3.1,222,0
-2026-11-30 20:35:21,"274 km ESE of Attu Station, Alaska",3.4,ml,1.6,178,0
-2026-11-30 20:33:16,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,13.5,199,0
-2026-11-30 20:28:44,"278 km ESE of Attu Station, Alaska",4.3,mb,10.0,284,0
-2026-11-30 20:24:18,"269 km ESE of Attu Station, Alaska",5.2,mww,10.0,416,0
-2026-11-30 20:12:57,"Rat Islands, Aleutian Islands, Alaska",3.3,ml,15.3,168,0
-2026-11-30 20:08:19,"297 km ESE of Attu Station, Alaska",4.2,mb,10.0,271,0
-2026-11-30 19:42:08,"292 km ESE of Attu Station, Alaska",4.1,ml,8.9,259,0
-2026-11-30 19:40:52,"Rat Islands, Aleutian Islands, Alaska",3.5,ml,6.9,188,0
-2026-11-30 19:39:20,"285 km ESE of Attu Station, Alaska",4.1,mb,10.0,259,0
-2026-11-30 19:21:47,"42 km S of Mākena, Hawaii",2.99,ml,46.79,138,0
-2026-11-30 19:17:38,"273 km ESE of Attu Station, Alaska",4.7,mb,10.0,340,0
-2026-11-30 19:14:50,"290 km ESE of Attu Station, Alaska",4.0,mb,10.0,246,0
-2026-11-30 19:12:29,"275 km ESE of Attu Station, Alaska",4.3,mb,10.0,284,0
-2026-11-30 18:33:50,"275 km ESE of Attu Station, Alaska",4.3,mb,10.0,284,0
-2026-11-30 18:16:07,"51 km SSE of Jurm, Afghanistan",4.4,mb,138.65,298,0
-2026-11-30 18:01:30,"18 km SE of Silver Springs, Nevada",4.44,mwr,6.0,673,0
-2026-11-30 17:58:47,"266 km ESE of Attu Station, Alaska",3.6,ml,12.2,199,0
-2026-11-30 17:54:55,"74 km WNW of Petersville, Alaska",2.9,ml,5.0,129,0
-2026-11-30 17:46:44,"287 km ESE of Attu Station, Alaska",3.5,ml,7.1,188,0
-2026-11-30 17:42:24,"Rat Islands, Aleutian Islands, Alaska",3.5,ml,5.9,188,0
-2026-11-30 17:35:52,"98 km SE of Perryville, Alaska",2.9,ml,5.0,129,0
-2026-11-30 17:25:27,"239 km SSE of Isangel, Vanuatu",4.7,mb,179.682,340,0
-2026-11-30 17:17:50,"298 km ESE of Attu Station, Alaska",3.1,ml,14.449,148,0
-2026-11-30 16:51:49,"271 km ESE of Attu Station, Alaska",3.8,ml,4.9,222,0
-2026-11-30 16:29:46,"291 km ESE of Attu Station, Alaska",3.6,ml,9.4,199,0
-2026-11-30 16:27:52,"269 km ESE of Attu Station, Alaska",3.7,ml,3.9,211,0
-2026-11-30 16:21:56,"281 km ESE of Attu Station, Alaska",3.3,ml,15.9,168,0
-2026-11-30 16:17:42,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,10.3,199,0
-2026-11-30 15:59:06,"269 km ESE of Attu Station, Alaska",3.9,ml,6.5,234,0
-2026-11-30 15:57:17,"288 km ESE of Attu Station, Alaska",4.4,ml,6.1,298,0
-2026-11-30 15:50:25,"26 km WSW of Tiquisate, Guatemala",4.7,mb,83.91,342,0
-2026-11-30 15:46:04,"298 km ESE of Attu Station, Alaska",3.7,ml,9.5,211,0
-2026-11-30 15:45:04,"289 km ESE of Attu Station, Alaska",3.9,ml,13.2,234,0
-2026-11-30 15:34:31,"Rat Islands, Aleutian Islands, Alaska",3.8,ml,1.8,222,0
-2026-11-30 15:30:43,"287 km ESE of Attu Station, Alaska",4.5,mb,10.0,312,0
-2026-11-30 15:28:08,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,6.3,199,0
-2026-11-30 15:26:47,"283 km ESE of Attu Station, Alaska",4.3,ml,10.2,284,0
-2026-11-30 15:22:30,"284 km ESE of Attu Station, Alaska",4.1,ml,5.9,259,0
-2026-11-30 15:16:41,"22 km NE of El Bolsón, Argentina",4.7,mb,211.722,340,0
-2026-11-30 15:07:00,"274 km ESE of Attu Station, Alaska",3.6,ml,3.6,199,0
-2026-11-30 14:58:53,"Rat Islands, Aleutian Islands, Alaska",3.5,ml,8.0,188,0
-2026-11-30 14:55:48,"287 km ESE of Attu Station, Alaska",3.6,ml,18.4,199,0
-2026-11-30 14:54:14,"297 km ESE of Attu Station, Alaska",3.5,ml,9.3,188,0
-2026-11-30 14:52:15,"297 km ESE of Attu Station, Alaska",3.4,ml,4.3,178,0
-2026-11-30 14:43:35,"283 km ESE of Attu Station, Alaska",3.7,ml,3.5,211,0
-2026-11-30 14:23:21,"58 km N of Cruz Bay, U.S. Virgin Islands",2.99,md,11.31,138,0
-2026-11-30 14:22:14,"290 km ESE of Attu Station, Alaska",3.7,ml,2.5,211,0
-2026-11-30 14:21:08,"282 km ESE of Attu Station, Alaska",4.1,ml,6.9,259,0
-2026-11-30 14:17:05,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,7.4,199,0
-2026-11-30 14:07:17,"286 km ESE of Attu Station, Alaska",3.5,ml,5.3,188,0
-2026-11-30 14:04:20,"Rat Islands, Aleutian Islands, Alaska",4.1,ml,10.5,259,0
-2026-11-30 14:03:30,"Rat Islands, Aleutian Islands, Alaska",3.7,ml,6.1,211,0
-2026-11-30 13:52:32,"20 km NNW of Goldsmith, Texas",2.5,ml,6.3232,96,0
-2026-11-30 13:51:06,"42 km NE of Chase, Alaska",2.6,ml,5.0,104,0
-2026-11-30 13:36:58,"294 km ESE of Attu Station, Alaska",3.4,ml,8.6,178,0
-2026-11-30 13:36:01,"4 km ESE of Nueva Palestina, Mexico",6.8,mww,138.61,804,1
-2026-11-30 13:32:15,"294 km ESE of Attu Station, Alaska",3.3,ml,4.0,168,0
-2026-11-30 13:26:57,"295 km ESE of Attu Station, Alaska",3.6,ml,11.6,199,0
-2026-11-30 13:24:53,"292 km ESE of Attu Station, Alaska",3.5,ml,2.2,188,0
-2026-11-30 13:11:52,"273 km ESE of Attu Station, Alaska",4.5,mb,10.0,312,0
-2026-11-30 13:10:50,"258 km ESE of Attu Station, Alaska",3.6,ml,5.2,199,0
-2026-11-30 13:00:00,"275 km ESE of Attu Station, Alaska",5.0,mb,10.0,385,0
-2026-11-30 12:53:16,"261 km ESE of Attu Station, Alaska",5.2,mb,10.0,416,0
-2026-11-30 12:41:45,"299 km ESE of Attu Station, Alaska",3.5,ml,4.3,188,0
-2026-11-30 12:24:31,"Rat Islands, Aleutian Islands, Alaska",3.5,ml,12.1,188,0
-2026-11-30 12:22:39,"Rat Islands, Aleutian Islands, Alaska",3.2,ml,14.7,158,0
-2026-11-30 11:40:07,"Rat Islands, Aleutian Islands, Alaska",3.3,ml,5.2,168,0
-2026-11-30 11:37:48,"295 km ESE of Attu Station, Alaska",3.5,ml,9.4,188,0
-2026-11-30 11:34:18,"289 km ESE of Attu Station, Alaska",3.4,ml,6.3,178,0
-2026-11-30 11:30:45,"285 km ESE of Attu Station, Alaska",3.5,ml,14.3,188,0
-2026-11-30 11:25:59,"293 km ESE of Attu Station, Alaska",3.7,ml,8.8,211,0
-2026-11-30 11:01:37,"57 km N of Isabela, Puerto Rico",2.96,md,10.38,135,0
-2026-11-30 10:51:43,"276 km ESE of Attu Station, Alaska",4.4,ml,16.0,298,0
-2026-11-30 10:47:55,"238 km ESE of Attu Station, Alaska",4.6,mb,10.0,326,0
-2026-11-30 10:36:29,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,13.5,199,0
-2026-11-30 10:34:31,"289 km ESE of Attu Station, Alaska",4.6,ml,9.3,326,0
-2026-11-30 10:33:59,northern Mid-Atlantic Ridge,5.3,mb,10.0,432,0
-2026-11-30 10:32:20,"63 km NNE of Isangel, Vanuatu",5.0,mb,294.788,385,0
-2026-11-30 10:28:27,"274 km ESE of Attu Station, Alaska",3.7,ml,2.6,211,0
-2026-11-30 10:21:08,"291 km ESE of Attu Station, Alaska",3.9,ml,8.3,234,0
-2026-11-30 10:14:08,"Rat Islands, Aleutian Islands, Alaska",3.5,ml,5.0,188,0
-2026-11-30 09:57:15,"286 km ESE of Attu Station, Alaska",4.0,ml,16.3,246,0
-2026-11-30 09:41:05,"278 km ESE of Attu Station, Alaska",4.3,ml,13.3,284,0
-2026-11-30 09:36:09,"289 km ESE of Attu Station, Alaska",3.8,ml,8.6,222,0
-2026-11-30 09:26:09,"279 km ESE of Attu Station, Alaska",3.9,ml,6.4,234,0
-2026-11-30 09:16:52,"113 km SE of Akhiok, Alaska",3.2,ml,35.4,158,0
-2026-11-30 09:16:16,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,3.4,199,0
-2026-11-30 09:04:41,"278 km ESE of Attu Station, Alaska",3.9,ml,1.0,234,0
-2026-11-30 08:54:25,"18 km NNW of Charlotte Amalie, U.S. Virgin Islands",3.06,md,29.42,144,0
-2026-11-30 08:39:19,"298 km ESE of Attu Station, Alaska",3.6,ml,6.1,199,0
-2026-11-30 08:32:12,"272 km ESE of Attu Station, Alaska",3.5,ml,7.3,188,0
-2026-11-30 08:25:07,"41 km N of Suárez, Puerto Rico",2.82,md,24.93,122,0
-2026-11-30 08:23:14,"295 km ESE of Attu Station, Alaska",4.2,mb,10.0,271,0
-2026-11-30 08:14:16,"296 km ESE of Attu Station, Alaska",3.7,ml,8.6,211,0
-2026-11-30 08:13:00,"283 km ESE of Attu Station, Alaska",3.7,ml,11.2,211,0
-2026-11-30 07:54:24,"294 km ESE of Attu Station, Alaska",4.0,ml,1.9,246,0
-2026-11-30 07:50:26,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,6.5,199,0
-2026-11-30 07:49:00,"64 km NNW of Arthurs Point, New Zealand",4.6,mwr,10.0,326,0
-2026-11-30 07:45:42,"274 km ESE of Attu Station, Alaska",4.6,mb,10.0,326,0
-2026-11-30 07:45:34,"70 km NNW of Arthurs Point, New Zealand",4.2,mb,10.0,271,0
-2026-11-30 07:44:35,"60 km NNW of Arthurs Point, New Zealand",4.0,mb,10.0,246,0
-2026-11-30 07:40:24,"270 km ESE of Attu Station, Alaska",4.3,mb,10.0,284,0
-2026-11-30 07:38:31,"283 km ESE of Attu Station, Alaska",3.8,ml,5.0,222,0
-2026-11-30 07:36:15,"289 km ESE of Attu Station, Alaska",3.9,ml,4.9,234,0
-2026-11-30 07:31:08,"286 km ESE of Attu Station, Alaska",3.7,ml,5.6,211,0
-2026-11-30 07:22:01,"16 km SE of Akhiok, Alaska",3.3,ml,32.1,168,0
-2026-11-30 07:19:20,"112 km SE of Akhiok, Alaska",3.6,ml,29.1,199,0
-2026-11-30 07:18:43,"103 km SE of Akhiok, Alaska",3.1,ml,32.5,148,0
-2026-11-30 07:14:43,"Rat Islands, Aleutian Islands, Alaska",4.2,mb,10.0,271,0
-2026-11-30 07:12:25,Kermadec Islands region,5.2,mb,93.38,416,0
-2026-11-30 07:08:26,"274 km ESE of Attu Station, Alaska",4.3,ml,10.5,284,0
-2026-11-30 07:07:25,"276 km ESE of Attu Station, Alaska",4.5,mb,10.0,312,0
-2026-11-30 07:04:42,"296 km ESE of Attu Station, Alaska",4.9,mb,10.0,369,0
-2026-11-30 06:55:31,"Rat Islands, Aleutian Islands, Alaska",4.4,ml,8.8,298,0
-2026-11-30 06:52:54,"287 km ESE of Attu Station, Alaska",5.4,mb,10.0,449,1
-2026-11-30 06:44:38,"251 km ESE of Attu Station, Alaska",4.2,ml,2.5,271,0
-2026-11-30 06:41:43,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,10.0,199,0
-2026-11-30 06:37:29,"280 km ESE of Attu Station, Alaska",4.4,ml,8.8,298,0
-2026-11-30 06:25:01,"283 km ESE of Attu Station, Alaska",4.9,mb,10.0,369,1
-2026-11-30 06:21:43,"283 km ESE of Attu Station, Alaska",4.3,mb,10.0,284,0
-2026-11-30 06:16:42,"270 km ESE of Attu Station, Alaska",4.2,ml,3.6,271,0
-2026-11-30 06:14:39,"298 km ESE of Attu Station, Alaska",4.0,ml,12.0,246,0
-2026-11-30 06:10:03,"Rat Islands, Aleutian Islands, Alaska",4.1,mb,10.0,259,0
-2026-11-30 06:07:52,"281 km ESE of Attu Station, Alaska",4.0,ml,1.2,246,0
-2026-11-30 06:04:56,"290 km ESE of Attu Station, Alaska",4.2,mb,10.0,271,0
-2026-11-30 05:59:58,"263 km ESE of Attu Station, Alaska",4.0,ml,6.3,246,0
-2026-11-30 05:55:50,"Rat Islands, Aleutian Islands, Alaska",3.7,ml,16.874,211,0
-2026-11-30 05:54:14,"277 km ESE of Attu Station, Alaska",3.9,ml,1.2,234,0
-2026-11-30 05:52:36,"289 km ESE of Attu Station, Alaska",4.1,mb,10.0,259,0
-2026-11-30 05:47:08,"Rat Islands, Aleutian Islands, Alaska",4.3,mb,10.0,284,0
-2026-11-30 05:45:46,"111 km SE of Akhiok, Alaska",2.9,ml,28.4,129,0
-2026-11-30 05:30:58,"285 km ESE of Attu Station, Alaska",3.7,ml,18.9,211,0
-2026-11-30 05:29:02,"Rat Islands, Aleutian Islands, Alaska",2.73,ml,5.47,115,0
-2026-11-30 05:21:59,"281 km ESE of Attu Station, Alaska",5.3,mb,10.0,432,1
-2026-11-30 05:18:25,"Rat Islands, Aleutian Islands, Alaska",5.0,mb,10.0,385,0
-2026-11-30 05:15:48,"278 km ESE of Attu Station, Alaska",4.1,ml,6.0,259,0
-2026-11-30 05:15:13,"Rat Islands, Aleutian Islands, Alaska",3.9,ml,6.3,234,0
-2026-11-30 05:12:54,"Rat Islands, Aleutian Islands, Alaska",4.2,ml,2.3,271,0
-2026-11-30 05:10:27,"291 km ESE of Attu Station, Alaska",3.9,ml,4.6,234,0
-2026-11-30 05:09:27,"295 km ESE of Attu Station, Alaska",4.0,ml,1.1,246,0
-2026-11-30 05:04:36,"Rat Islands, Aleutian Islands, Alaska",4.2,mb,10.0,271,0
-2026-11-30 04:57:46,"289 km ESE of Attu Station, Alaska",4.1,mb,10.49,259,0
-2026-11-30 04:55:15,"272 km ESE of Attu Station, Alaska",4.8,mb,10.0,354,0
-2026-11-30 04:53:57,"291 km ESE of Attu Station, Alaska",3.8,mb,10.374,222,0
-2026-11-30 04:38:52,"275 km ESE of Attu Station, Alaska",4.0,mb,10.113,246,0
-2026-11-30 04:36:02,"292 km ESE of Attu Station, Alaska",4.7,mb,15.145,340,0
-2026-11-30 04:32:33,"284 km ESE of Attu Station, Alaska",4.2,mb,5.698,271,0
-2026-11-30 04:29:20,"274 km ESE of Attu Station, Alaska",4.3,mb,10.0,284,0
-2026-11-30 04:28:24,"284 km ESE of Attu Station, Alaska",4.2,mb,16.064,271,0
-2026-11-30 04:25:20,"285 km ESE of Attu Station, Alaska",3.8,mb,10.0,222,0
-2026-11-30 04:19:54,"281 km ESE of Attu Station, Alaska",4.3,mb,10.506,284,0
-2026-11-30 04:18:50,"288 km ESE of Attu Station, Alaska",3.7,mb,8.318,211,0
-2026-11-30 04:09:40,"284 km ESE of Attu Station, Alaska",4.2,mb,8.931,271,0
-2026-11-30 04:04:26,"Rat Islands, Aleutian Islands, Alaska",4.0,ml,10.0,246,0
-2026-11-30 03:54:52,"293 km ESE of Attu Station, Alaska",4.4,mb,10.0,298,0
-2026-11-30 03:54:31,"294 km ESE of Attu Station, Alaska",4.1,mb,24.449,259,0
-2026-11-30 03:51:59,"15 km S of Karluk, Alaska",4.6,ml,28.4,326,0
-2026-11-30 03:51:22,"Rat Islands, Aleutian Islands, Alaska",4.1,mb,8.629,259,0
-2026-11-30 03:47:17,"293 km ESE of Attu Station, Alaska",4.8,mb,10.818,354,0
-2026-11-30 03:44:06,"4 km WNW of Willow, Alaska",3.5,ml,5.0,190,0
-2026-11-30 03:41:00,"290 km ESE of Attu Station, Alaska",4.3,mb,10.0,284,0
-2026-11-30 03:39:43,"276 km ESE of Attu Station, Alaska",4.3,mb,12.405,284,0
-2026-11-30 03:35:07,"287 km ESE of Attu Station, Alaska",5.6,mb,10.0,482,0
-2026-11-30 03:32:02,"276 km ESE of Attu Station, Alaska",4.2,ml,8.961,271,0
-2026-11-30 03:28:27,"288 km ESE of Attu Station, Alaska",4.0,mb,10.0,246,0
-2026-11-30 03:24:42,"280 km ESE of Attu Station, Alaska",4.6,mb,10.0,326,0
-2026-11-30 03:19:32,"40 km WNW of Saint Croix, U.S. Virgin Islands",2.8,md,13.21,121,0
-2026-11-30 03:18:11,"284 km ESE of Attu Station, Alaska",5.4,mb,19.348,449,0
-2026-11-30 03:16:45,"Rat Islands, Aleutian Islands, Alaska",4.7,mb,11.671,340,0
-2026-11-30 03:12:50,"287 km ESE of Attu Station, Alaska",6.0,mb,10.0,554,0
-2026-11-30 03:07:41,"295 km ESE of Attu Station, Alaska",7.4,mww,10.0,852,1
-2026-11-30 02:48:30,"78 km NNW of Thang, India",5.1,mww,37.861,400,0
-2026-11-30 02:28:34,"53 km W of Hawaiian Ocean View, Hawaii",2.51,ml,38.54,97,0
-2026-11-30 01:49:09,"197 km S of Burica, Panama",4.4,mb,10.0,298,0
-2026-11-30 00:47:32,"8 km WSW of Manhattan Beach, CA",3.5,mw,9.96,451,0
-2026-11-30 00:44:12,"272 km SSE of False Pass, Alaska",3.5,ml,18.3,188,0
-2026-11-30 00:19:06,"27 km SSW of Trapper Creek, Alaska",2.6,ml,55.6,104,0
-2026-11-29 23:37:46,"81 km W of Petrolia, CA",3.25,ml,23.0799999237061,162,0
-2026-11-29 22:36:13,"35 km NE of Miches, Dominican Republic",3.52,md,21.0,191,0
-2026-11-29 21:58:53,"117 km SSW of Sand Point, Alaska",2.8,ml,20.0,121,0
-2026-11-29 21:54:23,"36 km NW of Toyah, Texas",2.6,ml,6.0999,104,0
-2026-11-29 21:48:19,"104 km ENE of Georgetown, Saint Helena",5.0,mb,10.0,385,0
-2026-11-29 21:40:56,"43 km SSW of Sand Point, Alaska",2.6,ml,20.2,104,0
-2026-11-29 21:27:24,"36 km NW of Toyah, Texas",3.1,ml,7.2406,148,0
-2026-11-29 20:29:07,"173 km NW of Sola, Vanuatu",5.2,mww,10.0,416,0
-2026-11-29 20:12:52,"15 km NNE of Milford, Utah",3.21,ml,3.94,159,0
-2026-11-29 19:32:42,"5 km SSW of Bayano, Panama",4.6,mb,10.0,326,0
-2026-11-29 18:37:06,"20 km N of Paragonah, Utah",2.52,ml,7.13,98,0
-2026-11-29 17:53:10,"125 km WSW of Adak, Alaska",3.4,ml,23.794,178,0
-2026-11-29 17:19:48,"6 km WSW of Hermosa Beach, CA",2.8,ml,13.54,168,0
-2026-11-29 17:12:54,south of the Kermadec Islands,4.6,mb,35.126,326,0
-2026-11-29 17:04:37,"61 km NNW of Yelizovo, Russia",4.5,mb,188.452,312,0
-2026-11-29 15:19:02,"70 km WSW of Modisi, Indonesia",4.5,mb,168.059,312,0
-2026-11-29 15:17:42,"92 km SE of King Cove, Alaska",2.7,ml,9.3,112,0
-2026-11-29 14:44:51,"33 km E of Denali National Park, Alaska",3.1,ml,1.1,148,0
-2026-11-29 14:15:01,"74 km NNE of Suárez, Puerto Rico",3.05,md,26.0,143,0
-2026-11-29 12:37:26,"76 km NNE of Suárez, Puerto Rico",3.17,md,6.73,155,0
-2026-11-29 12:12:58,"5 km NW of Houston, Alaska",3.1,ml,34.4,148,0
-2026-11-29 11:28:17,"98 km SE of Akutan, Alaska",3.4,ml,10.4,178,0
-2026-11-29 11:14:50,"8 km NNW of Sand Point, Alaska",2.9,ml,84.7,129,0
-2026-11-29 11:13:56,"209 km N of Metinaro, Timor Leste",4.4,mb,534.174,298,0
-2026-11-29 11:04:00,"265 km W of Adak, Alaska",2.9,ml,72.0,129,0
-2026-11-29 08:42:39,"5 km W of Hermosa Beach, CA",2.96,ml,13.6,185,0
-2026-11-29 08:38:17,"59 km NE of Lae, Papua New Guinea",4.6,mb,74.947,326,0
-2026-11-29 07:34:59,central Mid-Atlantic Ridge,5.3,mb,10.0,432,0
-2026-11-29 07:32:34,"52 km E of Akutan, Alaska",3.1,ml,85.6,148,0
-2026-11-29 06:51:55,Prince Edward Islands region,5.3,mww,10.0,432,0
-2026-11-29 06:49:25,"119 km S of Pýrgos, Greece",4.2,mb,35.884,271,0
-2026-11-29 06:47:57,"18 km NNW of Camuy, Puerto Rico",2.78,md,15.79,119,0
-2026-11-29 06:03:03,"114 km SSE of Sand Point, Alaska",2.8,ml,2.7,121,0
-2026-11-29 05:10:10,"5 km SW of Lakeside, Montana",3.8,ml,22.001,283,0
-2026-11-29 05:07:20,"6 km W of Hermosa Beach, CA",3.01,ml,13.82,201,0
-2026-11-29 04:59:50,"57 km SSW of Wakefield, New Zealand",4.3,mwr,83.63,284,0
-2026-11-29 04:54:24,"182 km NW of Tobelo, Indonesia",4.9,mb,35.0,369,0
-2026-11-29 04:17:11,"36 km WNW of Naha, Japan",5.0,mww,38.294,386,0
-2026-11-29 04:14:37,"77 km S of Kaktovik, Alaska",2.8,ml,7.6,121,0
-2026-11-29 04:14:10,"78 km SSW of Lakatoro, Vanuatu",5.1,mww,10.0,400,0
-2026-11-29 04:08:59,"5 km WSW of Hermosa Beach, CA",3.95,mw,13.58,650,1
-2026-11-29 04:03:01,Gulf of Alaska,3.1,ml,5.0,148,0
-2026-11-29 03:53:23,"36 km NW of Atka, Alaska",2.5,ml,149.2,96,0
-2026-11-29 03:22:42,"65 km NNE of Punta Cana, Dominican Republic",3.24,md,47.11,162,0
-2026-11-29 02:27:59,"182 km N of Hicks Bay, New Zealand",5.1,mb,10.0,400,0
-2026-11-29 02:15:07,"45 km S of Port Graham, Alaska",2.6,ml,38.2,104,0
-2026-11-29 02:13:24,"95 km SSE of Atka, Alaska",2.9,ml,14.3,129,0
-2026-11-29 02:01:19,"12 km SSE of Volcano, Hawaii",2.66,ml,6.47,109,0
-2026-11-29 01:42:38,"Rat Islands, Aleutian Islands, Alaska",3.6,ml,42.9,199,0
-2026-11-29 01:30:50,"170 km NW of Tobelo, Indonesia",5.4,mb,35.0,449,0
-2026-11-29 01:12:04,"252 km SSW of Inuvik, Canada",3.4,ml,21.2,178,0
-2026-11-29 01:04:54,"93 km SSE of Atka, Alaska",2.9,ml,20.0,129,0
-2026-11-29 01:04:20,"164 km NW of Tobelo, Indonesia",4.5,mb,35.0,312,0
-2026-11-29 00:31:32,"5 km WSW of Hermosa Beach, CA",2.91,ml,13.17,151,0
-2026-11-29 00:27:25,"104 km SSE of San Agustín de Valle Fértil, Argentina",4.4,mb,118.019,298,0
-2026-11-29 00:13:32,"73 km SE of Hicks Bay, New Zealand",4.4,mb,10.0,298,0
-2026-11-28 23:42:26,"7 km WSW of Manhattan Beach, CA",3.5,mw,13.01,261,0
-2026-11-28 23:31:36,"204 km E of Sola, Vanuatu",4.8,mb,10.0,354,0
-2026-11-28 23:29:42,"6 km WSW of Hermosa Beach, CA",2.54,ml,12.61,103,0
-2026-11-28 23:15:58,"7 km WSW of Hermosa Beach, CA",2.62,ml,13.23,115,0
-2026-11-28 23:01:40,"53 km E of Khorugh, Tajikistan",4.2,mb,199.577,271,0
-2026-11-28 22:59:22,"74 km WNW of Petersville, Alaska",2.6,ml,4.0,104,0
-2026-11-28 22:54:59,"80 km SE of Adak, Alaska",2.5,ml,13.9,96,0
-2026-11-28 22:51:12,"62 km SE of Unalaska, Alaska",2.5,ml,45.3,96,0
-2026-11-28 22:46:41,"19 km ENE of Kuji, Japan",4.4,mb,55.482,298,0
-2026-11-28 22:27:56,"8 km WSW of Manhattan Beach, CA",3.92,mw,10.1,420,0
-2026-11-28 22:08:11,"7 km WSW of Manhattan Beach, CA",4.02,mw,11.89,636,1
-2026-11-28 21:16:29,"5 km WSW of Hermosa Beach, CA",2.74,ml,10.83,142,0
-2026-11-28 21:15:53,"86 km SSE of Akutan, Alaska",2.6,ml,14.5,104,0
-2026-11-28 21:14:25,"191 km NW of Tobelo, Indonesia",5.1,mb,31.172,400,0
-2026-11-28 21:12:46,"174 km NW of Tobelo, Indonesia",5.0,mb,35.716,385,0
-2026-11-28 21:03:26,"171 km NW of Tobelo, Indonesia",5.2,mb,33.526,416,0
-2026-11-28 20:51:27,"92 km SSE of Akutan, Alaska",2.7,ml,19.9,112,0
-2026-11-28 20:40:26,"176 km NNE of Yakutat, Alaska",2.7,ml,5.0,112,0
-2026-11-28 20:33:33,"118 km SSE of Sand Point, Alaska",2.7,ml,35.0,112,0
-2026-11-28 20:20:34,"10 km ENE of Ambon, Indonesia",4.5,mb,90.597,312,0
-2026-11-28 20:13:33,"53 km SSW of Watson Lake, Canada",5.1,mww,10.0,400,0
-2026-11-28 20:06:40,"8 km WSW of Manhattan Beach, CA",2.61,ml,11.44,123,0
-2026-11-28 19:43:15,"10 km WSW of Manhattan Beach, CA",2.95,ml,15.32,134,0
-2026-11-28 19:43:04,"8 km WSW of Manhattan Beach, CA",3.2,ml,12.56,211,0
-2026-11-28 19:41:40,"26 km W of Petrolia, CA",2.83,md,21.0599994659424,123,0
-2026-11-28 19:41:21,"7 km WSW of Manhattan Beach, CA",4.5,mw,12.75,872,1
-2026-11-28 19:27:26,"7 km WSW of Hermosa Beach, CA",2.55,ml,12.1,107,0
-2026-11-28 19:25:35,"Bonin Islands, Japan region",4.5,mb,10.0,312,0
-2026-11-28 19:04:41,"128 km S of Unalaska, Alaska",4.1,mb,10.0,259,0
-2026-11-28 19:03:29,"7 km WSW of Hermosa Beach, CA",3.78,mw,12.35,312,0
-2026-11-28 19:00:25,"249 km W of Adak, Alaska",2.8,ml,109.47,121,0
-2026-11-28 18:56:38,"91 km SSE of Akutan, Alaska",2.7,ml,22.3,112,0
-2026-11-28 18:49:18,"88 km SSE of Akutan, Alaska",2.6,ml,28.6,104,0
-2026-11-28 18:44:30,"89 km SSE of Akutan, Alaska",2.6,ml,25.9,104,0
-2026-11-28 18:34:44,"32 km SSE of Nelchina, Alaska",2.5,ml,22.0,96,0
-2026-11-28 18:32:29,"7 km WSW of Hermosa Beach, CA",2.8,ml,12.9,130,0
-2026-11-28 18:31:33,"8 km WSW of Hermosa Beach, CA",2.64,ml,16.22,108,0
-2026-11-28 18:30:45,"6 km WSW of Hermosa Beach, CA",3.73,mw,12.79,437,0
-2026-11-28 18:29:30,"8 km WSW of Manhattan Beach, CA",2.84,ml,12.27,128,0
-2026-11-28 18:23:46,"Rat Islands, Aleutian Islands, Alaska",3.3,ml,93.974,168,0
-2026-11-28 18:19:07,"13 km E of Zangguy, China",4.2,mb,10.0,271,0
-2026-11-28 18:07:45,"22 km SSE of Somes Bar, CA",2.54,md,35.3300018310547,99,0
-2026-11-28 18:01:36,"6 km W of Hermosa Beach, CA",3.68,mw,9.62,439,0
-2026-11-28 17:51:26,"5 km NE of Imabetsu, Japan",4.3,mb,166.345,284,0
-2026-11-28 17:38:14,"169 km N of Hicks Bay, New Zealand",5.2,mww,10.0,416,0
-2026-11-28 17:33:20,"7 km WSW of Hermosa Beach, CA",2.62,ml,14.39,144,0
-2026-11-28 17:30:29,"5 km SW of Manhattan Beach, CA",5.01,mw,12.82,946,1
-2026-11-28 17:10:04,"189 km N of Hicks Bay, New Zealand",5.5,mww,10.0,465,0
-2026-11-28 15:25:10,"52 km WNW of Ollagüe, Chile",4.2,mb,132.35,271,0
-2026-11-28 15:16:59,"60 km S of San Pedro de Atacama, Chile",4.2,mb,10.0,271,0
-2026-11-28 13:15:07,"62 km NNW of Yelizovo, Russia",6.7,mww,191.0,691,1
-2026-11-28 11:10:50,"282 km ESE of Chiniak, Alaska",3.3,ml,10.0,168,0
-2026-11-28 11:07:21,"46 km S of Tobelo, Indonesia",4.7,mb,161.068,340,0
-2026-11-28 10:53:26,"30 km WNW of Jeffrey City, Wyoming",2.5,ml,5.0,96,0
-2026-11-28 09:16:40,"132 km E of Neiafu, Tonga",4.6,mb,10.0,326,0
-2026-11-28 08:38:33,"15 km ENE of Hilltop, Texas",2.9,ml,6.0795,130,0
-2026-11-28 08:30:38,"154 km WSW of Banda Aceh, Indonesia",4.5,mb,33.891,312,0
-2026-11-28 07:10:49,"33 km SE of Malaga, New Mexico",2.5,ml,6.4203,96,0
-2026-11-28 06:29:20,"15 km NE of Milford, Utah",2.51,ml,2.11,97,0
-2026-11-28 06:11:42,"10 km WSW of Point MacKenzie, Alaska",4.0,ml,39.5,656,1
-2026-11-28 05:57:06,"17 km WNW of Hāwī, Hawaii",3.25,ml,31.39,165,0
-2026-11-28 05:48:38,"85 km SE of Unalaska, Alaska",2.7,ml,25.3,112,0
-2026-11-28 05:24:11,"160 km SSW of Akhiok, Alaska",3.0,ml,7.1,138,0
-2026-11-28 03:46:46,"22 km NNE of Susitna North, Alaska",2.8,ml,55.4,121,0
-2026-11-28 03:43:43,"76 km S of Perryville, Alaska",2.6,ml,2.9,104,0
-2026-11-28 03:33:28,"10 km SSW of San Lucas, CA",3.24,ml,8.1899995803833,166,0
-2026-11-28 03:08:28,"216 km NNW of Kuril’sk, Russia",4.2,mb,357.811,271,0
-2026-11-28 02:59:07,"207 km SE of Chiniak, Alaska",3.1,ml,10.0,148,0
-2026-11-28 02:55:35,"26 km NNW of Cuya, Chile",4.6,mb,78.805,326,0
-2026-11-28 02:25:05,"93 km W of San Antonio de los Cobres, Argentina",5.2,mww,174.617,416,0
-2026-11-28 01:36:46,"130 km NE of Bitung, Indonesia",4.7,mb,55.237,340,0
-2026-11-28 01:17:42,"73 km NNW of Phôngsali, Laos",5.1,mww,10.0,401,0
-2026-11-28 01:08:45,"167 km N of Hicks Bay, New Zealand",4.8,mb,10.0,354,0
-2026-11-28 00:20:19,"Volcano Islands, Japan region",4.4,mb,295.053,298,0
-2026-11-28 00:06:03,"69 km N of Tierras Nuevas Poniente, Puerto Rico",3.16,md,23.38,154,0
-2026-11-28 00:01:29,"17 km S of Nixon, Texas",3.0,ml,6.7878,138,0
-2026-11-27 23:59:10,"51 km NE of Pedro Bay, Alaska",2.7,ml,167.1,112,0
-2026-11-27 23:49:54,"6 km NW of Pinnacles, CA",2.58,md,5.30000019073486,102,0
-2026-11-27 23:41:53,"51 km SW of Gorontalo, Indonesia",4.0,mb,316.637,246,0
-2026-11-27 23:01:33,"19 km SSW of Pinehill, New Mexico",3.3,ml,5.0,168,0
-2026-11-27 22:55:46,"23 km N of Fishhook, Alaska",2.9,ml,15.1,129,0
-2026-11-27 22:27:55,"21 km SSW of Silver Peak, Nevada",3.51,ml,4.0396,190,0
-2026-11-27 21:54:39,"5 km WNW of Laconia, New Hampshire",2.5,ml,9.582,286,0
-2026-11-27 21:47:28,"Izu Islands, Japan region",4.5,mb,10.0,312,0
-2026-11-27 20:58:36,"53 km W of Hawaiian Ocean View, Hawaii",2.5,ml,33.44,96,0
-2026-11-27 20:55:14,"19 km NNE of Willow, Alaska",3.3,ml,5.6,168,0
-2026-11-27 20:08:46,"24 km SSW of Boca de Yuma, Dominican Republic",3.58,md,74.0,197,0
-2026-11-27 18:53:03,"13 km E of Susitna North, Alaska",2.8,ml,56.2,121,0
-2026-11-27 18:26:12,"220 km NE of Nagqu, China",4.2,mb,10.0,271,0
-2026-11-27 18:19:18,"52 km W of Hawaiian Ocean View, Hawaii",2.59,ml,37.2,103,0
-2026-11-27 17:50:13,"33 km WSW of Nanwalek, Alaska",3.0,ml,64.5,138,0
-2026-11-27 16:36:20,"53 km W of Hawaiian Ocean View, Hawaii",2.6,ml,45.74,104,0
-2026-11-27 16:04:45,"20 km SE of Pinnacles, CA",2.78,md,11.8500003814697,119,0
-2026-11-27 14:19:21,"58 km W of Hawaiian Ocean View, Hawaii",2.68,ml,6.45,110,0
-2026-11-27 14:18:33,"115 km N of Charlotte Amalie, U.S. Virgin Islands",3.37,md,27.26,175,0
-2026-11-27 13:40:06,"211 km WSW of Tual, Indonesia",4.3,mb,65.91,284,0
-2026-11-27 13:29:14,"74 km SSW of Nanwalek, Alaska",2.6,ml,49.2,104,0
-2026-11-27 12:48:16,"131 km WNW of Neiafu, Tonga",4.5,mb,271.603,312,0
-2026-11-27 12:19:45,"23 km N of Ridgecrest, CA",2.9,ml,6.15,130,0
-2026-11-27 12:07:32,"73 km NNW of San Antonio, Puerto Rico",3.52,md,9.0,191,0
-2026-11-27 11:02:25,"183 km SSE of Vilyuchinsk, Russia",4.8,mb,35.488,354,0
-2026-11-27 10:03:08,Fiji region,4.1,mb,554.031,259,0
-2026-11-27 07:56:45,"13 km SSW of Guánica, Puerto Rico",3.31,md,7.76,169,0
-2026-11-27 04:44:36,"Off the coast of Aisen, Chile",5.0,mww,10.0,385,0
-2026-11-27 04:17:10,"155 km WNW of Tobelo, Indonesia",4.6,mb,42.538,326,0
-2026-11-27 02:13:21,"89 km SSE of Sola, Vanuatu",5.0,mww,8.982,385,0
-2026-11-27 00:07:00,"107 km SSE of Auki, Solomon Islands",5.1,mb,74.064,400,0
-2026-11-26 23:53:00,"47 km N of Nikolski, Alaska",3.6,ml,127.924,199,0
-2026-11-26 23:31:07,"64 km SSE of Kaş, Turkey",4.1,mb,31.156,259,0
-2026-11-26 22:40:25,"55 km NE of Valmy, Nevada",2.9,ml,16.661,129,0
-2026-11-26 22:25:30,"19 km NNW of Goldsmith, Texas",2.7,ml,2.0264,112,0
-2026-11-26 22:21:44,"40 km SE of Cantwell, Alaska",3.1,ml,73.3,148,0
-2026-11-26 22:06:08,"10 km NE of Talmage, CA",2.5,md,6.88000011444092,96,0
-2026-11-26 21:43:20,"61 km SSW of Kaktovik, Alaska",3.3,ml,15.1,168,0
-2026-11-26 21:33:42,"63 km ENE of Punta Cana, Dominican Republic",3.21,md,21.12,159,0
-2026-11-26 20:16:52,"23 km NW of Fishhook, Alaska",2.6,ml,13.6,104,0
-2026-11-26 19:33:08,"Bonin Islands, Japan region",5.1,mww,84.59,400,0
-2026-11-26 18:04:47,"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.88,md,23.0,232,0
-2026-11-26 16:24:15,"13 km E of Shamakhi, Azerbaijan",4.2,mb,10.0,271,0
-2026-11-26 16:18:00,"95 km SSE of Sarangani, Philippines",4.5,mb,173.297,312,0
-2026-11-26 15:26:44,Revilla Gigedo Islands region,5.7,mww,10.0,500,0
-2026-11-26 15:26:02,"59 km N of Isabela, Puerto Rico",3.13,md,20.67,151,0
-2026-11-26 14:35:26,"19 km S of Weston, Colorado",2.5,ml,5.0,96,0
-2026-11-26 14:24:19,"39 km WSW of Chenega, Alaska",2.5,ml,0.0,96,0
-2026-11-26 13:51:50,"11 km N of Many Farms, Arizona",2.6,ml,10.0,104,0
-2026-11-26 13:51:23,"94 km NNE of Ruteng, Indonesia",4.3,mb,10.0,284,0
-2026-11-26 12:24:49,"99 km S of Acajutla, El Salvador",4.4,mb,50.689,298,0
-2026-11-26 12:16:31,"27 km NW of Ocotillo, CA",2.68,ml,10.33,112,0
-2026-11-26 09:24:21,"193 km SE of Perryville, Alaska",3.5,ml,0.9,188,0
-2026-11-26 09:22:45,"265 km WNW of Houma, Tonga",5.2,mb,493.861,416,0
-2026-11-26 09:08:40,"204 km S of Taliwang, Indonesia",5.5,mb,15.139,465,0
-2026-11-26 09:00:41,"225 km S of Taliwang, Indonesia",4.8,mb,10.0,354,0
-2026-11-26 08:50:30,"49 km NW of Toyah, Texas",3.0,ml,6.7023,139,0
-2026-11-26 07:23:22,"27 km NW of Ocotillo, CA",2.8,ml,10.77,122,0
-2026-11-26 07:20:40,"27 km NW of Ocotillo, CA",3.61,ml,11.91,291,0
-2026-11-26 06:19:59,Carlsberg Ridge,4.4,mb,10.0,298,0
-2026-11-26 06:17:19,western Indian-Antarctic Ridge,4.4,mb,10.0,298,0
-2026-11-26 05:08:25,"3 km SW of Ferndale, CA",2.83,md,16.5200004577637,125,0
-2026-11-26 03:58:39,"19 km S of Intipucá, El Salvador",4.2,mb,84.228,271,0
-2026-11-26 03:30:28,"97 km SW of Puerto Madero, Mexico",4.6,mb,10.0,326,0
-2026-11-26 03:22:48,"22 km SSW of Nanwalek, Alaska",3.0,ml,54.8,138,0
-2026-11-26 02:47:44,"117 km SSW of Nikolski, Alaska",3.7,ml,5.079,211,0
-2026-11-26 02:32:05,"283 km ESE of Attu Station, Alaska",4.3,mb,37.219,284,0
-2026-11-26 02:29:35,Kermadec Islands region,4.4,mb,355.498,298,0
-2026-11-26 02:09:17,"184 km N of Hicks Bay, New Zealand",5.0,mww,10.0,385,0
-2026-11-26 01:48:44,"183 km N of Hicks Bay, New Zealand",5.2,mww,12.687,416,0
-2026-11-26 01:23:45,"222 km E of Levuka, Fiji",4.4,mb,584.486,298,0
-2026-11-26 01:12:27,"80 km ENE of Ouzinkie, Alaska",2.5,ml,20.4,96,0
-2026-11-26 01:12:19,"8 km NNE of Walker, CA",2.98,md,5.17999982833862,137,0
-2026-11-26 00:50:01,"112 km NNE of Vieques, Puerto Rico",3.39,md,10.09,177,0
-2026-11-26 00:37:31,"90 km SE of False Pass, Alaska",3.0,ml,22.891,138,0
-2026-11-25 23:22:09,"104 km SE of King Cove, Alaska",2.7,ml,4.2,112,0
-2026-11-25 23:22:08,"7 km NW of Pinnacles, CA",2.66,md,6.1399998664856,109,0
-2026-11-25 22:45:01,"104 km SSE of Sand Point, Alaska",2.7,ml,5.0,112,0
-2026-11-25 22:13:21,"23 km W of Nanwalek, Alaska",2.7,ml,65.1,112,0
-2026-11-25 21:55:11,"125 km W of Adak, Alaska",2.7,ml,126.644,112,0
-2026-11-25 21:47:40,"50 km N of Hatillo, Puerto Rico",3.12,md,9.76,150,0
-2026-11-25 21:32:33,"190 km N of Hicks Bay, New Zealand",4.8,mb,10.0,354,0
-2026-11-25 20:30:44,"122 km SSW of Atka, Alaska",2.8,ml,14.3,121,0
-2026-11-25 18:59:29,"13 km NW of Port-Vila, Vanuatu",4.7,mb,51.54,341,0
-2026-11-25 18:55:28,"105 km S of Unalaska, Alaska",2.8,ml,30.4,121,0
-2026-11-25 18:54:32,"83 km SW of Nikolski, Alaska",2.9,ml,12.0,129,0
-2026-11-25 18:26:34,"50 km NNW of Charlotte Amalie, U.S. Virgin Islands",2.87,md,24.57,127,0
-2026-11-25 18:22:45,"72 km N of Charlotte Amalie, U.S. Virgin Islands",3.1,md,27.74,148,0
-2026-11-25 18:19:43,"96 km SSW of Unalaska, Alaska",2.9,ml,27.5,129,0
-2026-11-25 18:07:59,"5 km NNW of Itháki, Greece",4.4,mb,49.971,298,0
-2026-11-25 17:58:07,"94 km SSE of Sand Point, Alaska",3.0,ml,13.6,138,0
-2026-11-25 17:20:39,"105 km SE of Nikolski, Alaska",3.9,mb,9.93,234,0
-2026-11-25 16:51:06,"96 km SW of Adak, Alaska",2.5,ml,20.7,96,0
-2026-11-25 16:44:27,"96 km SW of Adak, Alaska",2.6,ml,28.5,104,0
-2026-11-25 16:27:37,"60 km S of Ivanof Bay, Alaska",2.7,ml,24.5,112,0
-2026-11-25 16:23:53,"92 km SW of Adak, Alaska",3.4,ml,35.0,178,0
-2026-11-25 16:20:46,"63 km N of Charlotte Amalie, U.S. Virgin Islands",3.4,md,23.89,178,0
-2026-11-25 15:47:47,"67 km N of Tierras Nuevas Poniente, Puerto Rico",3.18,md,20.34,156,0
-2026-11-25 15:28:46,"91 km ESE of Adak, Alaska",2.6,ml,220.9,104,0
-2026-11-25 14:04:08,"76 km SE of Chignik, Alaska",2.8,ml,20.8,121,0
-2026-11-25 13:39:19,"32 km SE of Malaga, New Mexico",2.9,ml,7.7789,129,0
-2026-11-25 13:16:08,"132 km S of False Pass, Alaska",4.3,mb,36.868,284,0
-2026-11-25 12:42:14,"134 km WSW of Nikolski, Alaska",3.0,ml,35.0,138,0
-2026-11-25 12:08:12,"67 km NNE of Luwuk, Indonesia",5.0,mb,106.384,385,0
-2026-11-25 11:31:51,"51 km S of Denali National Park, Alaska",2.5,ml,5.0,96,0
-2026-11-25 11:17:30,"18 km S of Nixon, Texas",2.5,ml,7.7529,96,0
+country,continent,iso3,population,cases,todayCases,deaths,todayDeaths,recovered,active,critical,tests
+Afghanistan,Asia,AFG,40754388,234174,0,7996,0,211080,15098,0,1390730
+Albania,Europe,ALB,2866374,334863,0,3605,0,330233,1025,0,1941032
+Algeria,Africa,DZA,45350148,272010,0,6881,0,183061,82068,0,230960
+Andorra,Europe,AND,77463,48015,0,165,0,0,47850,0,249838
+Angola,Africa,AGO,35027343,107327,0,1937,0,103419,1971,0,1499795
+Anguilla,North America,AIA,15230,3904,0,12,0,0,3892,0,51382
+Antigua and Barbuda,North America,ATG,99509,9106,0,146,0,8954,6,0,18901
+Argentina,South America,ARG,46010234,10128845,0,130841,0,9997258,746,0,35716069
+Armenia,Asia,ARM,2971966,451831,0,8777,0,435162,7892,0,3242901
+Aruba,North America,ABW,107609,44224,0,292,0,42438,1494,2,177885
+Australia,Australia-Oceania,AUS,26068792,11853144,0,24414,0,11820014,8716,3,81916639
+Austria,Europe,AUT,9066710,6081287,0,22542,0,6054934,3811,0,211273524
+Azerbaijan,Asia,AZE,10300205,835234,0,10400,0,824089,745,0,7748050
+Bahamas,North America,BHS,400516,38084,0,844,0,36366,874,1,257839
+Bahrain,Asia,BHR,1783983,729549,0,1574,0,727915,60,0,10948549
+Bangladesh,Asia,BGD,167885689,2049377,0,29493,0,0,2019884,0,15254399
+Barbados,North America,BRB,288023,110578,0,648,0,108647,1283,0,814159
+Belarus,Europe,BLR,9432800,994037,0,7118,0,985592,1327,0,13646641
+Belgium,Europe,BEL,11668278,4861695,0,34376,0,4826798,521,0,37454182
+Belize,North America,BLZ,412190,71409,0,688,0,0,70721,0,576016
+Benin,Africa,BEN,12784726,28036,0,163,0,27847,26,0,604310
+Bermuda,North America,BMU,61939,18860,0,165,0,18685,10,0,1029558
+Bhutan,Asia,BTN,787941,62697,0,21,0,61564,1112,0,2303734
+Bolivia,South America,BOL,11992656,1212131,0,22407,0,1177145,12579,220,2710261
+Bosnia,Europe,BIH,3249317,403615,0,16388,0,379084,8143,0,1884721
+Botswana,Africa,BWA,2441162,330638,0,2801,0,327049,788,1,2026898
+Brazil,South America,BRA,215353593,38743918,0,711380,0,36249161,1783377,0,63776166
+British Virgin Islands,North America,VGB,30596,7392,0,64,0,0,7328,0,107339
+Brunei,Asia,BRN,445431,343719,0,225,0,243601,99893,3,717784
+Bulgaria,Europe,BGR,6844597,1339851,0,38748,0,1292944,8159,22,11671043
+Burkina Faso,Africa,BFA,22102838,22114,0,400,0,21596,118,0,248995
+Burundi,Africa,BDI,12624840,54721,0,38,0,53569,1114,0,345742
+Cabo Verde,Africa,CPV,567678,64477,0,417,0,63755,305,23,401622
+Cambodia,Asia,KHM,17168639,139103,0,3056,0,136044,3,0,3091420
+Cameroon,Africa,CMR,27911548,125379,0,1974,0,123280,125,0,1751774
+Canada,North America,CAN,38388419,4946090,0,59034,0,4881312,5744,99,66572774
+Caribbean Netherlands,North America,BES,26647,11682,0,38,0,10476,1168,0,30126
+Cayman Islands,North America,CYM,67277,31472,0,37,0,8553,22882,1,222773
+Central African Republic,Africa,CAF,5016678,15440,0,113,0,15200,127,2,81294
+Chad,Africa,TCD,17413580,7701,0,194,0,4874,2633,0,191341
+Channel Islands,Europe,JEY,176463,101717,0,228,0,101321,168,0,1252808
+Chile,South America,CHL,19250195,5384853,0,64497,0,5252450,67906,7,50382097
+China,Asia,CHN,1448471400,503302,0,5272,0,379053,118977,0,160000000
+Colombia,South America,COL,51512762,6400173,0,143200,0,6212152,44821,342,36951507
+Comoros,Africa,COM,907419,9109,0,161,0,8939,9,0,0
+Congo,Africa,COG,5797805,25375,0,386,0,24006,983,0,347815
+Cook Islands,Australia-Oceania,COK,17571,7203,0,2,0,7150,51,0,19690
+Costa Rica,North America,CRI,5182354,1238883,0,9428,0,0,1229455,0,4659757
+Croatia,Europe,HRV,4059286,1309728,0,18687,0,1258432,32609,0,5660084
+Cuba,North America,CUB,11305652,1115251,0,8530,0,1106660,61,0,14402674
+Curaçao,North America,CUW,165529,45986,0,295,0,44720,971,3,496693
+Cyprus,Asia,CYP,1223387,681110,0,1365,0,679745,0,0,9640118
+Czechia,Europe,CZE,10736784,4759041,0,43517,0,4715206,318,2,57834241
+Côte d'Ivoire,Africa,CIV,27742298,88384,0,835,0,87497,52,0,1690934
+DRC,Africa,COD,95240792,99338,0,1468,0,84489,13381,0,846704
+Denmark,Europe,DNK,5834950,3183756,0,8814,0,3174942,0,0,129333107
+Diamond Princess,Unknown,,0,712,0,13,0,699,0,0,0
+Djibouti,Africa,DJI,1016097,15690,0,189,0,15427,74,0,305941
+Dominica,North America,DMA,72344,16038,0,74,0,15964,0,0,229344
+Dominican Republic,North America,DOM,11056370,675890,0,4384,0,671316,190,4,3740928
+Ecuador,South America,ECU,18113361,1070188,0,36043,0,1034145,0,0,3082403
+Egypt,Africa,EGY,106156692,516023,0,24613,0,442182,49228,122,3693367
+El Salvador,North America,SLV,6550389,201855,0,4230,0,179410,18215,0,2610114
+Equatorial Guinea,Africa,GNQ,1496662,17229,0,183,0,16907,139,5,365697
+Eritrea,Africa,ERI,3662244,10189,0,103,0,10086,0,0,23693
+Estonia,Europe,EST,1321910,628070,0,3001,0,0,625069,0,6968103
+Ethiopia,Africa,ETH,120812698,501157,0,7574,0,488171,5412,0,5565340
+Falkland Islands (Malvinas),South America,FLK,3539,1930,0,0,0,1930,0,0,8632
+Faroe Islands,Europe,FRO,49233,34658,0,28,0,0,34630,0,778000
+Fiji,Australia-Oceania,FJI,909466,69117,0,885,0,67226,1006,0,672883
+Finland,Europe,FIN,5554960,1516117,0,11958,0,1503989,170,0,12108977
+France,Europe,FRA,65584518,40138560,0,167642,0,39970918,0,0,271490188
+French Guiana,South America,GUF,314169,98041,0,420,0,11254,86367,6,651257
+French Polynesia,Australia-Oceania,PYF,284164,79254,0,650,0,0,78604,0,0
+Gabon,Africa,GAB,2331533,49051,0,307,0,48674,70,0,1621909
+Gambia,Africa,GMB,2558482,12626,0,372,0,12189,65,0,155686
+Georgia,Asia,GEO,3968738,1861665,0,17132,0,0,1844533,0,16920079
+Germany,Europe,DEU,83883596,38828995,0,183027,0,38240600,405368,0,122332384
+Ghana,Africa,GHA,32395450,171889,0,1462,0,170425,2,0,2541625
+Gibraltar,Europe,GIB,33704,20550,0,113,0,0,20437,0,534283
+Greece,Europe,GRC,10316637,6101379,0,37869,0,0,6063510,0,102228365
+Greenland,North America,GRL,56973,11971,0,21,0,2761,9189,4,164926
+Grenada,North America,GRD,113475,19693,0,238,0,19358,97,4,182981
+Guadeloupe,North America,GLP,399794,203235,0,1021,0,0,202214,0,938039
+Guatemala,North America,GTM,18584039,1291293,0,20289,0,1269891,1113,5,7593848
+Guinea,Africa,GIN,13865691,38572,0,468,0,37757,347,0,660107
+Guinea-Bissau,Africa,GNB,2063367,9614,0,177,0,8929,508,6,145231
+Guyana,South America,GUY,794045,74137,0,1300,0,72013,824,0,733218
+Haiti,North America,HTI,11680283,34667,0,860,0,33734,73,0,132422
+Holy See (Vatican City State),Europe,VAT,799,29,0,0,0,29,0,0,0
+Honduras,North America,HND,10221247,474590,0,11165,0,0,463425,0,1660662
+Hong Kong,Asia,HKG,7604299,2937609,0,14924,0,2916005,6680,0,76127725
+Hungary,Europe,HUN,9606259,2230232,0,49048,0,2152155,29029,0,11394556
+Iceland,Europe,ISL,345393,209906,0,229,0,0,209677,0,1996384
+India,Asia,IND,1406631776,45035393,0,533570,0,0,44501823,0,935879495
+Indonesia,Asia,IDN,279134505,6829221,0,162063,0,6647104,20054,0,114158919
+Iran,Asia,IRN,86022837,7627186,0,146811,0,0,7480375,0,57320267
+Iraq,Asia,IRQ,42164965,2465545,0,25375,0,2439497,673,0,19544451
+Ireland,Europe,IRL,5020199,1734582,0,9491,0,1724921,170,19,13083449
+Isle of Man,Europe,IMN,85732,38008,0,116,0,0,37892,0,150753
+Israel,Asia,ISR,9326000,4841772,0,12707,0,4798473,30592,0,41373364
+Italy,Europe,ITA,60262770,26723249,0,196487,0,26361218,165544,22,281126449
+Jamaica,North America,JAM,2985094,156869,0,3756,0,0,153113,0,1183986
+Japan,Asia,JPN,125584838,33803572,0,74694,0,0,33728878,0,100414883
+Jordan,Asia,JOR,10300869,1746997,0,14122,0,1731007,1868,59,17201885
+Kazakhstan,Asia,KAZ,19205043,1411831,0,13848,0,1383020,14963,24,11575012
+Kenya,Africa,KEN,56215221,344130,0,5689,0,337309,1132,0,3967062
+Kiribati,Australia-Oceania,KIR,123419,5085,0,24,0,2703,2358,3,0
+Kuwait,Asia,KWT,4380326,667158,0,2570,0,0,664588,0,8455743
+Kyrgyzstan,Asia,KGZ,6728271,206897,0,2991,0,196406,7500,131,1907195
+Lao People's Democratic Republic,Asia,LAO,7481023,218970,0,758,0,0,218212,0,1233207
+Latvia,Europe,LVA,1848837,982505,0,6715,0,971406,4384,0,7885792
+Lebanon,Asia,LBN,6684849,1243838,0,10952,0,1087587,145299,74,4795578
+Lesotho,Africa,LSO,2175699,36138,0,723,0,25980,9435,0,431221
+Liberia,Africa,LBR,5305117,8090,0,295,0,7783,12,2,139824
+Libyan Arab Jamahiriya,Africa,LBY,7040745,507274,0,6437,0,500835,2,0,2483848
+Liechtenstein,Europe,LIE,38387,21574,0,94,0,0,21480,0,112457
+Lithuania,Europe,LTU,2661708,1397806,0,9897,0,1387478,431,0,10540357
+Luxembourg,Europe,LUX,642371,391232,0,1232,0,0,390000,0,4587145
+MS Zaandam,Unknown,,0,9,0,2,0,7,0,0,0
+Macao,Asia,MAC,667490,27673,0,123,0,3487,24063,0,7850
+Macedonia,Europe,MKD,2081304,350567,0,9976,0,337068,3523,0,2226216
+Madagascar,Africa,MDG,29178077,68486,0,1426,0,66862,198,0,531329
+Malawi,Africa,MWI,20180839,89535,0,2686,0,0,86849,0,624784
+Malaysia,Asia,MYS,33181072,5278406,0,37348,0,5233268,7790,11,68580916
+Maldives,Asia,MDV,540985,186694,0,316,0,163687,22691,25,2213831
+Mali,Africa,MLI,21473764,33164,0,743,0,32332,89,0,804909
+Malta,Europe,MLT,444033,121420,0,885,0,120149,386,0,2170600
+Marshall Islands,Australia-Oceania,MHL,60057,16138,0,17,0,16121,0,0,0
+Martinique,North America,MTQ,374087,230354,0,1102,0,0,229252,0,828928
+Mauritania,Africa,MRT,4901981,63848,0,997,0,62471,380,0,1009957
+Mauritius,Africa,MUS,1274727,43025,0,1051,0,41278,696,0,358675
+Mayotte,Africa,MYT,286259,42027,0,188,0,0,41839,0,176919
+Mexico,North America,MEX,131562772,7702809,0,334958,0,6899865,467986,0,20013810
+Micronesia,Australia-Oceania,FSM,117489,26547,0,65,0,0,26482,0,82430
+Moldova,Europe,MDA,4013171,635145,0,12218,0,0,622927,0,3216305
+Monaco,Europe,MCO,39783,17181,0,67,0,0,17114,0,78646
+Mongolia,Asia,MNG,3378078,1011496,0,2284,0,1009212,0,0,4030048
+Montenegro,Europe,MNE,627950,296542,0,2846,0,291794,1902,0,2769281
+Montserrat,North America,MSR,4965,1403,0,8,0,1376,19,0,17762
+Morocco,Africa,MAR,37772756,1278992,0,16303,0,0,1262689,0,13001033
+Mozambique,Africa,MOZ,33089461,233731,0,2250,0,228805,2676,11,1371127
+Myanmar,Asia,MMR,55227143,641873,0,19495,0,620159,2219,0,11711514
+N. Korea,Asia,PRK,25990679,4772813,0,74,0,4772739,0,0,0
+Namibia,Africa,NAM,2633874,172389,0,4106,0,167099,1184,0,1062663
+Nauru,Australia-Oceania,NRU,10903,5393,0,1,0,5347,45,0,20509
+Nepal,Asia,NPL,30225582,1003450,0,12031,0,991322,97,0,6047766
+Netherlands,Europe,NLD,17211447,8635786,0,22992,0,8612599,195,0,25984435
+New Caledonia,Australia-Oceania,NCL,290915,80064,0,314,0,0,79750,0,98964
+New Zealand,Australia-Oceania,NZL,4898203,2621111,0,5697,0,2613791,1623,0,7768604
+Nicaragua,North America,NIC,6779100,18491,0,225,0,4225,14041,0,0
+Niger,Africa,NER,26083660,9931,0,312,0,8890,729,1,254538
+Nigeria,Africa,NGA,216746934,267188,0,3155,0,259953,4080,11,5708974
+Niue,Australia-Oceania,NIU,1622,1059,0,0,0,1056,3,0,0
+Norway,Europe,NOR,5511370,1509732,0,6638,0,1503094,0,0,11002430
+Oman,Asia,OMN,5323993,399449,0,4628,0,0,394821,0,25000000
+Pakistan,Asia,PAK,229488994,1581936,0,30664,0,1538689,12583,0,30589153
+Palau,Australia-Oceania,PLW,18233,6290,0,10,0,6276,4,0,71434
+Palestine,Asia,PSE,5345541,621008,0,5404,0,615445,159,0,3078533
+Panama,North America,PAN,4446964,1059893,0,8727,0,1051102,64,16,7882622
+Papua New Guinea,Australia-Oceania,PNG,9292169,46864,0,670,0,46168,26,0,249149
+Paraguay,South America,PRY,7305843,837602,0,20155,0,0,817447,0,2657506
+Peru,South America,PER,33684208,4572667,0,222161,0,4350506,0,4,39010194
+Philippines,Asia,PHL,112508994,4140383,0,66864,0,4067381,6138,0,36102746
+Poland,Europe,POL,37739785,6661991,0,120598,0,0,6541393,0,39323709
+Portugal,Europe,PRT,10140570,5643062,0,28126,0,5614809,127,61,46139518
+Qatar,Asia,QAT,2979915,514524,0,690,0,513687,147,16,4065369
+Romania,Europe,ROU,19031335,3529735,0,68929,0,3460149,657,21,28758667
+Russia,Europe,RUS,145805947,24124215,0,402756,0,23545818,175641,0,273400000
+Rwanda,Africa,RWA,13600464,133518,0,1468,0,132039,11,0,6021981
+Réunion,Africa,REU,908061,494595,0,921,0,0,493674,0,1603660
+S. Korea,Asia,KOR,51329899,34571873,0,35934,0,34535939,0,0,15804065
+Saint Helena,Africa,SHN,6115,2166,0,0,0,2,2164,0,0
+Saint Kitts and Nevis,North America,KNA,53871,6607,0,48,0,6559,0,0,126958
+Saint Lucia,North America,LCA,185113,30215,0,410,0,29805,0,0,210983
+Saint Martin,North America,MAF,39730,12324,0,63,0,0,12261,0,112382
+Saint Pierre Miquelon,North America,SPM,5759,3452,0,2,0,2449,1001,0,25400
+Saint Vincent and the Grenadines,North America,VCT,111551,9674,0,124,0,9493,57,0,114197
+Samoa,Australia-Oceania,WSM,202239,17006,0,31,0,1605,15370,0,187397
+San Marino,Europe,SMR,34085,26185,0,128,0,26011,46,0,196855
+Sao Tome and Principe,Africa,STP,227679,6778,0,80,0,6685,13,0,29600
+Saudi Arabia,Asia,SAU,35844909,841469,0,9646,0,0,831823,0,45481735
+Senegal,Africa,SEN,17653671,89053,0,1971,0,87024,58,0,1146543
+Serbia,Europe,SRB,8653016,2615054,0,18057,0,2596608,389,0,13463733
+Seychelles,Africa,SYC,99426,51220,0,172,0,51048,0,0,0
+Sierra Leone,Africa,SLE,8306436,7779,0,126,0,0,7653,0,259958
+Singapore,Asia,SGP,5943546,3006155,0,2024,0,3004131,0,4,24756666
+Sint Maarten,North America,SXM,43966,11051,0,92,0,10905,54,0,62056
+Slovakia,Europe,SVK,5460193,1877605,0,21224,0,1856381,0,23,7448789
+Slovenia,Europe,SVN,2078034,1356546,0,7100,0,1349424,22,0,2847701
+Solomon Islands,Australia-Oceania,SLB,721159,25954,0,199,0,0,25755,0,0
+Somalia,Africa,SOM,16841795,27334,0,1361,0,13182,12791,0,400466
+South Africa,Africa,ZAF,60756135,4076463,0,102595,0,3912506,61362,192,26795090
+South Sudan,Africa,SSD,11618511,18819,0,147,0,18115,557,1,410280
+Spain,Europe,ESP,46719142,13914811,0,121760,0,13762417,30634,231,471036328
+Sri Lanka,Asia,LKA,21575842,672754,0,16897,0,655852,5,0,6486117
+St. Barth,North America,BLM,9945,5507,0,6,0,0,5501,0,78646
+Sudan,Africa,SDN,45992020,63993,0,5046,0,58947,0,0,562941
+Suriname,South America,SUR,596831,82588,0,1408,0,0,81180,0,242207
+Swaziland,Africa,SWZ,1184817,75191,0,1427,0,73116,648,0,1048704
+Sweden,Europe,SWE,10218971,2754129,0,27407,0,2726492,230,0,19500873
+Switzerland,Europe,CHE,8773637,4453053,0,14452,0,4438309,292,0,23833472
+Syrian Arab Republic,Asia,SYR,19364809,57743,0,3165,0,54578,0,0,146269
+Taiwan,Asia,TWN,23888595,10241523,0,19005,0,10222518,0,0,30742304
+Tajikistan,Asia,TJK,9957464,17786,0,125,0,17264,397,0,0
+Tanzania,Africa,TZA,63298550,43223,0,846,0,0,42377,0,0
+Thailand,Asia,THA,70078203,4770149,0,34586,0,4692636,42927,0,17273454
+Timor-Leste,Asia,TLS,1369429,23460,0,138,0,23102,220,0,278529
+Togo,Africa,TGO,8680837,39572,0,290,0,39281,1,0,815204
+Tokelau,Australia-Oceania,TKL,1378,80,0,0,0,0,80,0,0
+Tonga,Australia-Oceania,TON,107749,16950,0,13,0,15638,1299,0,535009
+Trinidad and Tobago,North America,TTO,1406585,191496,0,4390,0,187078,28,0,913289
+Tunisia,Africa,TUN,12046656,1153361,0,29423,0,0,1123938,0,5013383
+Turkey,Asia,TUR,85561976,17232066,0,102174,0,0,17129892,0,162743369
+Turks and Caicos Islands,North America,TCA,39741,6752,0,40,0,6709,3,4,616788
+Tuvalu,Australia-Oceania,TUV,12066,2943,0,1,0,0,2942,0,0
+UAE,Asia,ARE,10081785,1067030,0,2349,0,0,1064681,0,200732262
+UK,Europe,GBR,68497907,24910387,0,232112,0,24678275,0,0,522526476
+USA,North America,USA,334805269,111820082,0,1219487,0,109814428,786167,940,1186851502
+Uganda,Africa,UGA,48432863,172149,0,3632,0,100431,68086,0,3012408
+Ukraine,Europe,UKR,43192122,5557995,0,112418,0,5445577,0,0,32603805
+Uruguay,South America,URY,3496016,1041111,0,7664,0,1030944,2503,18,6114822
+Uzbekistan,Asia,UZB,34382084,253662,0,1637,0,241486,10539,23,1377915
+Vanuatu,Australia-Oceania,VUT,321832,12019,0,14,0,11976,29,0,24976
+Venezuela,South America,VEN,29266991,552695,0,5856,0,546537,302,31,3359014
+Vietnam,Asia,VNM,98953541,11625195,0,43206,0,10640971,941018,0,85826548
+Wallis and Futuna,Australia-Oceania,WLF,10982,3550,0,8,0,438,3104,0,20508
+Western Sahara,Africa,ESH,626161,10,0,1,0,9,0,0,0
+Yemen,Asia,YEM,31154867,11945,0,2159,0,9124,662,0,329592
+Zambia,Africa,ZMB,19470234,349304,0,4069,0,341316,3919,0,4112961
+Zimbabwe,Africa,ZWE,15331428,266359,0,5740,0,258888,1731,12,2525756
