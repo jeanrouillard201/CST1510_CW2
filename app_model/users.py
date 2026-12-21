@@ -5,6 +5,7 @@ generate_hash and is_valid_hash are the Week 9 functions, unchanged.
 register_user and login_user keep the same shape: they return (True or False, message).
 """
 
+import re
 import secrets
 import sqlite3
 import time
@@ -13,6 +14,24 @@ import bcrypt
 
 
 # ---- passwords (Week 9) -----------------------------------------------------
+
+# Each rule = (regex, message shown if the password does NOT match it)
+PASSWORD_RULES = [
+    (r"^\S{8,}$",       "at least 8 characters, no spaces"),
+    (r"[A-Z]",           "one uppercase letter"),
+    (r"[a-z]",           "one lowercase letter"),
+    (r"\d",              "one digit"),
+    (r"[^\w\s]",         "one special character (!@#$...)"),
+]
+
+
+def validate_password(password):
+    """Check a password against the regex rules. Returns (True or False, a message)."""
+    missing = [msg for pattern, msg in PASSWORD_RULES if not re.search(pattern, password)]
+    if missing:
+        return False, "Password needs: " + ", ".join(missing) + "."
+    return True, "OK"
+
 
 def generate_hash(password):
     """Turn a password into a bcrypt hash (returned as text)."""
@@ -74,8 +93,9 @@ def register_user(conn, username, password):
     username = username.strip()
     if username == "":
         return False, "Username cannot be empty."
-    if len(password) < 8:
-        return False, "Password must be at least 8 characters."
+    ok, message = validate_password(password)
+    if not ok:
+        return False, message
     try:
         add_user(conn, username, generate_hash(password))
     except sqlite3.IntegrityError:          # the UNIQUE rule on username
@@ -123,8 +143,9 @@ def request_reset(conn, username):
 
 def reset_password(conn, username, code, new_password):
     """Check the code, then set the new password. Returns (True or False, a message)."""
-    if len(new_password) < 8:
-        return False, "Password must be at least 8 characters."
+    ok, message = validate_password(new_password)
+    if not ok:
+        return False, message
     cur = conn.cursor()
     cur.execute("SELECT code_hash, expires_at FROM password_resets WHERE username = ?", (username.strip(),))
     row = cur.fetchone()
